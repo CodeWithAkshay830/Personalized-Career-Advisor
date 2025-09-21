@@ -2,7 +2,6 @@
 
 🚀 **An intelligent career guidance platform specifically designed for Indian students, powered by advanced AI algorithms to provide personalized career recommendations, skills assessments, and learning paths.**
 
-![CareerAI Banner](https://via.placeholder.com/800x200/4F46E5/FFFFFF?text=CareerAI+-+Your+Personalized+Career+Navigator)
 
 ## ✨ Features
 
